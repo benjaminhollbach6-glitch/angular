@@ -67,7 +67,7 @@
     "@angular/platform-server": "workspace:*",
     "@angular/router": "workspace:*",
     "@angular/service-worker": "workspace:*",
-    "@angular/ssr": "20.2.0-next.2",
+    "@angular/ssr": "20.3.21",
     "@babel/cli": "7.28.0",
     "@babel/core": "7.28.0",
     "@babel/generator": "7.28.0",
@@ -209,7 +209,7 @@
     "tslint-eslint-rules": "5.4.0",
     "tslint-no-toplevel-property-access": "0.0.2",
     "typed-graphqlify": "^3.1.1",
-    "undici": "^7.0.0",
+    "undici": "^7.24.0",
     "vrsource-tslint-rules": "6.0.0"
   },
   "resolutions": {
